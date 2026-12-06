@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explotación del suelo en áreas verdes</title>
+<style>
+:root{--bosque:#1f3a2b;--hoja:#5f8f4e;--tierra:#6b4a2f;--arcilla:#c9a27a;--hueso:#f3efe4}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;line-height:1.7;background:var(--hueso);color:#26211b}
+nav{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;padding:1rem;font-family:system-ui,sans-serif;font-size:.95rem}
+nav a,footer a{color:inherit}
+.hero{background:linear-gradient(var(--bosque),#2f5a3f);color:var(--hueso);text-align:center;padding-bottom:0}
+.hero h1{font-size:clamp(1.9rem,6vw,3.6rem);max-width:18ch;margin:2rem auto 1rem;line-height:1.15;padding:0 1rem}
+.hero>p{max-width:55ch;margin:0 auto 2.5rem;padding:0 1rem}
+.capas{display:grid}
+.capas span{padding:.9rem;font-family:system-ui,sans-serif;font-size:.9rem}
+.capas span:nth-child(1){background:var(--hoja)}
+.capas span:nth-child(2){background:#4a3524}
+.capas span:nth-child(3){background:var(--tierra)}
+.capas span:nth-child(4){background:#8a8279;color:#222}
+section{padding:3rem 1.2rem;max-width:960px;margin:0 auto}
+section h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-top:0;color:var(--bosque)}
+.oscura{max-width:none;background:var(--tierra);color:var(--hueso)}
+.oscura>*{max-width:960px;margin-left:auto;margin-right:auto}
+.oscura h2{color:#f0d9b8}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.rejilla article{background:rgba(0,0,0,.22);border-left:4px solid var(--arcilla);padding:1rem 1.2rem}
+.rejilla h3{margin:0 0 .3rem}
+.rejilla p{margin:0}
+.nota{font-style:italic;color:#5b5348}
+details{background:#fff;border:1px solid var(--arcilla);margin-bottom:.6rem}
+summary{cursor:pointer;padding:.9rem 1rem;font-weight:bold;color:var(--bosque)}
+details p{margin:0;padding:0 1rem 1rem}
+details[open]{border-color:var(--hoja)}
+#opciones{display:grid;gap:.6rem}
+#opciones button{font:inherit;text-align:left;padding:.8rem 1rem;border:2px solid var(--hoja);background:#fff;cursor:pointer}
+#opciones button:hover,#opciones button:focus-visible{background:#e5efd9}
+#opciones button.bien{background:var(--hoja);color:#fff}
+#opciones button.mal{background:#b5533c;border-color:#b5533c;color:#fff}
+#resultado{font-weight:bold;min-height:1.7em}
+footer{background:var(--bosque);color:var(--hueso);text-align:center;padding:1.5rem 1rem;font-size:.9rem}
+footer p{margin:.3rem 0}
+@media(prefers-reduced-motion:no-preference){.rejilla article{transition:transform .2s}.rejilla article:hover{transform:translateY(-3px)}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <a href="#que-es">Qué es</a><a href="#causas">Causas</a><a href="#consecuencias">Consecuencias</a><a href="#soluciones">Soluciones</a><a href="#datos">Pruébate</a>
+  </nav>
+  <h1>Cada construcción empieza donde terminó un área verde</h1>
+  <p>La explotación del suelo es el uso excesivo o inadecuado de la tierra. Cuando crece la ciudad, el verde pierde espacio.</p>
+  <div class="capas" aria-hidden="true"><span>Pasto y árboles</span><span>Suelo fértil</span><span>Subsuelo y agua</span><span>Roca madre</span></div>
+</header>
+
+<main>
+<section id="que-es">
+  <h2>¿Qué es la explotación del suelo?</h2>
+  <p>El suelo tarda siglos en formarse y muy poco en degradarse. Lo explotamos al construir sobre áreas verdes, deforestar, sobrecultivar, extraer materiales o dejar basura sobre él. Un parque, un bosque o un terreno con vegetación cumplen funciones que no se ven a simple vista: filtran el agua de lluvia, enfrían el ambiente, limpian el aire y sirven de casa a muchas especies.</p>
+</section>
+
+<section id="causas" class="oscura">
+  <h2>Causas</h2>
+  <div class="rejilla">
+    <article><h3>Crecimiento urbano</h3><p>Nuevas colonias, calles y plazas se construyen sobre terrenos que antes eran verdes.</p></article>
+    <article><h3>Deforestación</h3><p>Se talan árboles para obtener madera o para abrir espacio a casas y negocios.</p></article>
+    <article><h3>Agricultura intensiva</h3><p>Sembrar sin descanso y usar agroquímicos empobrece la tierra.</p></article>
+    <article><h3>Extracción de materiales</h3><p>Arena, grava y piedra se sacan del suelo y dejan cicatrices en el paisaje.</p></article>
+    <article><h3>Basura y contaminación</h3><p>Plásticos, aceites y residuos se filtran y dañan la tierra y el agua.</p></article>
+    <article><h3>Falta de planeación</h3><p>Sin reglas claras, se construye donde no se debe.</p></article>
+  </div>
+</section>
+
+<section id="consecuencias">
+  <h2>Consecuencias</h2>
+  <p class="nota">Toca cada una para ver qué provoca.</p>
+  <div class="acordeon">
+    <details><summary>Pérdida de biodiversidad</summary><p>Aves, insectos y pequeños animales pierden su hogar y su alimento. Menos especies significa un ecosistema más frágil.</p></details>
+    <details><summary>Inundaciones y erosión</summary><p>El concreto no absorbe agua. La lluvia corre por la superficie, arrastra tierra y puede inundar calles y casas.</p></details>
+    <details><summary>Calor en la ciudad</summary><p>Sin árboles que den sombra, el asfalto y el concreto retienen calor y suben la temperatura.</p></details>
+    <details><summary>Peor calidad del aire</summary><p>Menos plantas significa menos oxígeno y menos captura de polvo y contaminantes.</p></details>
+    <details><summary>Menos agua en el subsuelo</summary><p>Si el suelo está sellado, la lluvia no recarga los mantos de agua que usamos.</p></details>
+    <details><summary>Daño a la salud y al bienestar</summary><p>Las personas pierden lugares para caminar, jugar y descansar, lo que afecta su salud física y emocional.</p></details>
+  </div>
+</section>
+
+<section id="soluciones" class="oscura">
+  <h2>Soluciones y acciones</h2>
+  <div class="rejilla">
+    <article><h3>Planear la ciudad</h3><p>Proteger zonas verdes en los planes de desarrollo y exigir que se cumplan.</p></article>
+    <article><h3>Reforestar</h3><p>Plantar árboles nativos, que necesitan menos agua y ayudan a la fauna local.</p></article>
+    <article><h3>Techos y muros verdes</h3><p>Llevar vegetación a edificios cuando ya no hay terreno libre.</p></article>
+    <article><h3>Separar la basura</h3><p>Reducir, reutilizar y reciclar para que menos residuos terminen en el suelo.</p></article>
+    <article><h3>Cuidar los parques</h3><p>No tirar basura, no pisar áreas sembradas y reportar daños.</p></article>
+    <article><h3>Informar a otros</h3><p>Hablar del tema en casa, en la escuela y en redes. Una persona informada multiplica el cuidado.</p></article>
+  </div>
+</section>
+
+<section id="datos">
+  <h2>Pon a prueba lo que aprendiste</h2>
+  <p id="pregunta"></p>
+  <div id="opciones"></div>
+  <p id="resultado" role="status"></p>
+</section>
+</main>
+
+<footer>
+  <p>Proyecto integrador: Explotación del suelo y identificación en S.C.L.C.</p>
+  <p>Integrantes: Heber Isau Itzin López y Sánchez Pérez Omar David. Catedrático: Ramos Díaz Fanny Viviana.</p>
+  <p><a href="gentrificacion.html">Ver gentrificación</a> · <a href="espacio-personal.html">Ver espacio personal</a></p>
+</footer>
+<script>
+const preguntas=[
+ {q:"¿Qué pasa con la lluvia cuando el suelo está cubierto de concreto?",o:["Se absorbe más rápido","Corre por la superficie y puede inundar","Se convierte en abono"],c:1},
+ {q:"¿Cuál de estas es una acción para cuidar el suelo?",o:["Reforestar con árboles nativos","Quemar la basura","Talar para ampliar calles"],c:0},
+ {q:"¿Por qué importan las áreas verdes en una ciudad?",o:["Solo sirven de adorno","Dan sombra, limpian el aire y recargan el agua","Aumentan el ruido"],c:1}
+];
+let i=0,puntos=0;
+const q=document.getElementById("pregunta"),op=document.getElementById("opciones"),res=document.getElementById("resultado");
+function mostrar(){
+ if(i>=preguntas.length){q.textContent="Terminaste el reto.";op.innerHTML="";res.textContent=`Obtuviste ${puntos} de ${preguntas.length} aciertos.`;
+  const b=document.createElement("button");b.textContent="Intentar de nuevo";b.onclick=()=>{i=0;puntos=0;mostrar()};op.appendChild(b);return}
+ const p=preguntas[i];q.textContent=`${i+1}. ${p.q}`;res.textContent="";op.innerHTML="";
+ p.o.forEach((t,n)=>{const b=document.createElement("button");b.textContent=t;
+  b.onclick=()=>{const ok=n===p.c;if(ok)puntos++;b.classList.add(ok?"bien":"mal");
+   res.textContent=ok?"¡Correcto!":"Casi. La respuesta correcta es: "+p.o[p.c];
+   [...op.children].forEach(x=>x.disabled=true);setTimeout(()=>{i++;mostrar()},1600)};
+  op.appendChild(b)});
+}
+mostrar();
+</script>
+</body>
+</html>

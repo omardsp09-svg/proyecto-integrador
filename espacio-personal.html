@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espacio personal</title>
+<style>
+:root{--cielo:#e8f1fb;--azul:#3b6fb6;--lila:#b9a7e8;--menta:#bfe8d6;--tinta:#233044;--blanco:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cielo);color:var(--tinta);font-family:"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.7}
+header{text-align:center;padding:2.5rem 1rem 1rem}
+h1{font-size:clamp(2rem,7vw,3.4rem);margin:0 0 .6rem;color:var(--azul)}
+header p{max-width:55ch;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-top:1.2rem}
+nav a{background:var(--blanco);color:var(--azul);padding:.45rem 1.1rem;border-radius:99px;text-decoration:none;box-shadow:0 2px 6px rgba(59,111,182,.2)}
+section{max-width:900px;margin:0 auto;padding:2.5rem 1.2rem}
+.tinte{max-width:none;background:#f3effc}
+.tinte>*{max-width:900px;margin-left:auto;margin-right:auto}
+h2{color:var(--azul);font-size:clamp(1.5rem,4.5vw,2.1rem);margin-top:0}
+.anillos{position:relative;width:min(88vw,380px);aspect-ratio:1;margin:1.5rem auto}
+.anillos button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;border:3px solid var(--blanco);cursor:pointer;font:inherit;color:var(--tinta);display:flex;align-items:flex-start;justify-content:center;padding-top:.5rem;font-size:.85rem}
+.a4{width:100%;height:100%;background:#d8e8f8}
+.a3{width:74%;height:74%;background:var(--menta)}
+.a2{width:48%;height:48%;background:var(--lila)}
+.a1{width:24%;height:24%;background:var(--azul);color:var(--blanco)!important;align-items:center!important;padding:0!important;font-size:.7rem!important}
+.anillos button.activo{outline:4px solid var(--tinta)}
+.detalle{background:var(--blanco);border-radius:1rem;padding:1rem 1.3rem;text-align:center}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.tarjetas article{background:var(--blanco);border-radius:1.4rem;padding:1.1rem 1.3rem;box-shadow:0 4px 14px rgba(120,100,200,.15)}
+.tarjetas article:nth-child(odd){border-radius:1.4rem 1.4rem 1.4rem .3rem}
+.tarjetas h3{margin:0 0 .3rem;color:#6a55b5}
+.tarjetas p{margin:0}
+.lista li{margin-bottom:.6rem}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-bottom:1.5rem}
+.dos>div{background:var(--blanco);border-radius:1rem;padding:1rem 1.3rem}
+.dos h3,.tinte>h3{color:#6a55b5;margin-top:0}
+.frases{display:flex;flex-wrap:wrap;gap:.5rem}
+.frases button{font:inherit;padding:.5rem 1rem;border:2px solid var(--azul);background:var(--blanco);color:var(--azul);border-radius:99px;cursor:pointer}
+.frases button:hover,.frases button:focus-visible{background:var(--azul);color:var(--blanco)}
+.grande{font-size:1.25rem;font-weight:600;background:var(--blanco);border-left:6px solid var(--lila);border-radius:.6rem;padding:.8rem 1rem}
+footer{text-align:center;padding:1.5rem 1rem;font-size:.9rem;background:var(--azul);color:var(--blanco)}
+footer a{color:var(--blanco)}
+footer p{margin:.3rem 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>Tu espacio, tus límites</h1>
+  <p>El espacio personal es la distancia, la privacidad y la tranquilidad que cada quien necesita para sentirse cómodo. Respetarlo es respetar a la persona.</p>
+  <nav><a href="#zonas">Zonas</a><a href="#tipos">Tipos</a><a href="#senales">Señales</a><a href="#acciones">Acciones</a></nav>
+</header>
+
+<main>
+<section id="zonas">
+  <h2>Las cuatro zonas de distancia</h2>
+  <p>Según el antropólogo Edward T. Hall, las personas manejamos distintas distancias según la relación que tenemos. Toca una zona.</p>
+  <div class="anillos" id="anillos">
+    <button data-z="publica" class="a4">Pública</button>
+    <button data-z="social" class="a3">Social</button>
+    <button data-z="personal" class="a2">Personal</button>
+    <button data-z="intima" class="a1">Íntima</button>
+  </div>
+  <div class="detalle" id="detalle" role="status"><strong>Íntima</strong> (hasta unos 45 cm): familia cercana, pareja y amistades muy cercanas. Entrar sin permiso incomoda.</div>
+</section>
+
+<section id="tipos" class="tinte">
+  <h2>Tipos de espacio personal</h2>
+  <div class="tarjetas">
+    <article><h3>Físico</h3><p>La distancia de tu cuerpo. Incluye abrazos, saludos y contacto: nadie debe tocarte si no quieres.</p></article>
+    <article><h3>Emocional</h3><p>Lo que sientes y decides compartir. No tienes que contar todo ni dar explicaciones.</p></article>
+    <article><h3>Digital</h3><p>Tu celular, tus redes y tus mensajes. No se revisan, no se difunden fotos ni datos sin permiso.</p></article>
+    <article><h3>Mental</h3><p>Tu derecho a pensar, opinar y tener silencio sin presión ni burlas.</p></article>
+    <article><h3>De tiempo</h3><p>Los momentos para descansar o estar solo, sin que otros exijan tu atención.</p></article>
+    <article><h3>De objetos y lugares</h3><p>Tu cuarto, mochila y pertenencias. Se pide permiso antes de usarlos o entrar.</p></article>
+  </div>
+</section>
+
+<section id="senales">
+  <h2>Cómo saber que invadiste un espacio</h2>
+  <ul class="lista">
+    <li>La persona se aleja, cruza los brazos o cambia de postura.</li>
+    <li>Evita mirarte o responde con frases muy cortas.</li>
+    <li>Cambia de tema, sonríe forzado o se muestra tensa.</li>
+    <li>Dice "no" o "déjame", aunque sea en voz baja. Un "no" siempre se respeta.</li>
+  </ul>
+</section>
+
+<section id="acciones" class="tinte">
+  <h2>Acciones para respetar y poner límites</h2>
+  <div class="dos">
+    <div><h3>Para respetar a otros</h3><ul><li>Pide permiso antes de abrazar o tocar.</li><li>No revises celulares ni cosas ajenas.</li><li>Evita preguntas muy personales.</li><li>Cuida el volumen y la cercanía en lugares públicos.</li><li>Si te dicen que no, acepta sin molestarte.</li></ul></div>
+    <div><h3>Para poner tus límites</h3><ul><li>Habla con calma y claridad.</li><li>Usa frases directas.</li><li>Alejarte también es una forma válida de decir no.</li><li>Busca apoyo de un adulto o amigo de confianza si insisten.</li></ul></div>
+  </div>
+  <h3>Frases que puedes usar</h3>
+  <div class="frases" id="frases"></div>
+  <p id="frase-sal" class="grande" role="status">Elige una situación.</p>
+</section>
+</main>
+
+<footer>
+  <p>Proyecto integrador: Explotación del suelo y identificación en S.C.L.C.</p>
+  <p>Heber Isau Itzin López · Sánchez Pérez Omar David · Catedrático: Ramos Díaz Fanny Viviana</p>
+  <p><a href="explotacion.html">Explotación del suelo</a> · <a href="gentrificacion.html">Gentrificación</a></p>
+</footer>
+<script>
+const zonas={
+ intima:"<strong>Íntima</strong> (hasta unos 45 cm): familia cercana, pareja y amistades muy cercanas. Entrar sin permiso incomoda.",
+ personal:"<strong>Personal</strong> (45 cm a 1.2 m): amigos y compañeros con confianza. Es la distancia de una conversación normal.",
+ social:"<strong>Social</strong> (1.2 a 3.6 m): conocidos, maestros, personas en una tienda o una oficina.",
+ publica:"<strong>Pública</strong> (más de 3.6 m): desconocidos, una exposición frente al grupo o un evento."
+};
+const botones=document.querySelectorAll("#anillos button"),det=document.getElementById("detalle");
+botones.forEach(b=>b.addEventListener("click",()=>{
+ botones.forEach(x=>x.classList.toggle("activo",x===b));
+ det.innerHTML=zonas[b.dataset.z];
+}));
+const situaciones={
+ "Alguien se acerca demasiado":"\"Necesito un poco más de espacio, por favor.\"",
+ "Quieren ver mi celular":"\"Prefiero que no lo revises. Es privado.\"",
+ "No quiero un abrazo":"\"Hoy prefiero un saludo. Gracias por entender.\"",
+ "Me hacen preguntas muy personales":"\"Eso no quiero contarlo. ¿Cambiamos de tema?\"",
+ "Necesito estar solo":"\"Necesito un rato para mí. Después platicamos.\""
+};
+const cont=document.getElementById("frases"),sal=document.getElementById("frase-sal");
+Object.entries(situaciones).forEach(([s,f])=>{
+ const b=document.createElement("button");b.textContent=s;
+ b.onclick=()=>sal.textContent=f;cont.appendChild(b);
+});
+</script>
+</body>
+</html>

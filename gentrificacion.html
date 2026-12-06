@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gentrificación en San Cristóbal de Las Casas</title>
+<style>
+:root{--noche:#1b1530;--rojo:#d6362f;--amarillo:#f2b632;--turquesa:#1fa6a0;--rosa:#e0457b;--crema:#fff6e5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--noche);color:var(--crema);font-family:"Trebuchet MS","Segoe UI",sans-serif;line-height:1.65}
+.greca{height:18px;background:repeating-linear-gradient(90deg,var(--rojo) 0 24px,var(--amarillo) 24px 48px,var(--turquesa) 48px 72px,var(--rosa) 72px 96px)}
+header{text-align:center}
+header h1{font-size:clamp(2.4rem,9vw,5.5rem);line-height:1;margin:2rem 1rem .5rem;font-weight:900;letter-spacing:-.03em;color:var(--amarillo)}
+.sub{font-size:1.15rem;margin:0 1rem;color:var(--turquesa);font-weight:bold}
+.intro{max-width:56ch;margin:1.2rem auto;padding:0 1rem}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;padding:1rem}
+nav a{color:var(--noche);background:var(--crema);padding:.4rem 1rem;border-radius:99px;text-decoration:none;font-weight:bold}
+nav a:hover,nav a:focus-visible{background:var(--amarillo)}
+section{padding:3rem 1.2rem;max-width:900px;margin:0 auto}
+.azul{max-width:none;background:#2b2150}
+.azul>*{max-width:900px;margin-left:auto;margin-right:auto}
+h2{font-size:clamp(1.7rem,5vw,2.5rem);margin-top:0;color:var(--amarillo)}
+h3{margin-top:0;color:var(--turquesa)}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.tabs button{font:inherit;font-weight:bold;padding:.6rem 1.2rem;border:2px solid var(--rosa);background:transparent;color:var(--crema);border-radius:.4rem;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--rosa)}
+.panel{border-left:6px solid var(--rojo);padding:.5rem 1.2rem;background:#271f47}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.dos>div{padding:1rem 1.3rem;border-top:6px solid var(--turquesa);background:#1b1530}
+.dos>div:last-child{border-top-color:var(--rojo)}
+.pasos{padding-left:1.4rem}
+.pasos li{margin-bottom:.9rem;padding-left:.4rem}
+.frase{font-size:1.3rem;font-weight:bold}
+textarea{width:100%;font:inherit;padding:.8rem;border-radius:.4rem;border:2px solid var(--turquesa);background:var(--crema);color:var(--noche)}
+#enviar{font:inherit;font-weight:bold;margin-top:.7rem;padding:.7rem 1.4rem;background:var(--amarillo);border:0;border-radius:.4rem;cursor:pointer}
+#salida{font-style:italic;color:var(--amarillo);min-height:1.6em}
+footer{text-align:center;font-size:.9rem;padding-bottom:1.5rem}
+footer .greca{margin-bottom:1.2rem}
+footer a{color:var(--amarillo)}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--amarillo);outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <div class="greca" aria-hidden="true"></div>
+  <h1>¿De quién es la ciudad?</h1>
+  <p class="sub">Gentrificación en San Cristóbal de Las Casas, Chiapas</p>
+  <p class="intro">Cuando una zona se vuelve atractiva para turistas y extranjeros, sube todo lo que cuesta vivir ahí. Muchas veces, quienes la hicieron grande son los primeros en irse.</p>
+  <nav><a href="#concepto">Concepto</a><a href="#cambios">Cambios</a><a href="#efectos">Efectos</a><a href="#hacer">Qué hacer</a></nav>
+</header>
+
+<main>
+<section id="concepto">
+  <h2>¿Qué es la gentrificación?</h2>
+  <p>Es el proceso por el que un barrio popular cambia porque llegan personas con mayor poder adquisitivo, negocios turísticos e inversión inmobiliaria. La zona se "mejora", pero los precios suben y los habitantes originales ya no pueden pagar la renta, los productos ni los servicios.</p>
+  <p>En San Cristóbal, el crecimiento del turismo y la llegada de personas extranjeras han acelerado este proceso, sobre todo en el centro y en los barrios cercanos.</p>
+</section>
+
+<section id="cambios">
+  <h2>Qué está cambiando</h2>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-t="vivienda">Vivienda</button>
+    <button role="tab" aria-selected="false" data-t="comercio">Comercio</button>
+    <button role="tab" aria-selected="false" data-t="cultura">Cultura</button>
+    <button role="tab" aria-selected="false" data-t="movilidad">Calles</button>
+  </div>
+  <div class="panel" id="vivienda">
+    <h3>Vivienda más cara</h3>
+    <p>Casas que antes se rentaban a familias locales se convierten en hospedajes temporales o se ofrecen en dólares. Las rentas suben y las familias se mudan a las periferias, lejos de su trabajo y sus escuelas.</p>
+  </div>
+  <div class="panel" id="comercio" hidden>
+    <h3>Comercio para el visitante</h3>
+    <p>Tiendas de barrio, mercados y talleres son reemplazados por cafés, bares y tiendas turísticas. Los productos básicos y los servicios suben de precio.</p>
+  </div>
+  <div class="panel" id="cultura" hidden>
+    <h3>Identidad en riesgo</h3>
+    <p>Lenguas indígenas, fiestas, artesanía y costumbres corren el riesgo de volverse un espectáculo para el turista y dejar de ser vida cotidiana. Con la salida de familias, se debilitan las tradiciones.</p>
+  </div>
+  <div class="panel" id="movilidad" hidden>
+    <h3>Calles y servicios saturados</h3>
+    <p>Más tráfico, ruido, basura y consumo de agua en una ciudad con servicios limitados. Los habitantes sienten que su espacio ya no es para ellos.</p>
+  </div>
+</section>
+
+<section id="efectos" class="azul">
+  <h2>Ventajas y desventajas</h2>
+  <div class="dos">
+    <div><h3>Lo que puede aportar</h3><ul><li>Empleos en turismo y servicios</li><li>Inversión y mejoras en espacios públicos</li><li>Intercambio cultural y apoyo a artesanos</li></ul></div>
+    <div><h3>Lo que cuesta</h3><ul><li>Desplazamiento de familias locales</li><li>Aumento de precios de casas, comida y servicios</li><li>Pérdida de identidad y costumbres</li><li>Desigualdad entre quienes ganan y quienes pagan</li></ul></div>
+  </div>
+</section>
+
+<section id="hacer">
+  <h2>Qué podemos hacer</h2>
+  <ol class="pasos">
+    <li><strong>Consumir local.</strong> Comprar en mercados, talleres y negocios de familias de la ciudad.</li>
+    <li><strong>Respetar la comunidad.</strong> Aprender sobre las costumbres antes de visitar y no tratar las tradiciones como disfraz.</li>
+    <li><strong>Exigir reglas.</strong> Pedir a las autoridades control de rentas temporales y protección de la vivienda local.</li>
+    <li><strong>Turismo responsable.</strong> Hospedarse en lugares que respeten a su comunidad y no saturen los servicios.</li>
+    <li><strong>Conservar nuestra identidad.</strong> Hablar, enseñar y celebrar lo propio. Lo que se comparte se mantiene vivo.</li>
+  </ol>
+</section>
+
+<section id="reflexion" class="azul">
+  <h2>Para reflexionar</h2>
+  <p class="frase">Si el lugar donde creciste se volviera inalcanzable para ti, ¿qué cambiarías?</p>
+  <textarea id="nota" rows="3" placeholder="Escribe aquí tu respuesta"></textarea>
+  <button id="enviar">Mostrar mi reflexión</button>
+  <p id="salida" role="status"></p>
+</section>
+</main>
+
+<footer>
+  <div class="greca" aria-hidden="true"></div>
+  <p>Proyecto integrador: Explotación del suelo y identificación en S.C.L.C.</p>
+  <p>Heber Isau Itzin López · Sánchez Pérez Omar David · Catedrático: Ramos Díaz Fanny Viviana</p>
+  <p><a href="explotacion.html">Explotación del suelo</a> | <a href="espacio-personal.html">Espacio personal</a></p>
+</footer>
+<script>
+const tabs=document.querySelectorAll(".tabs button");
+tabs.forEach(b=>b.addEventListener("click",()=>{
+ tabs.forEach(x=>x.setAttribute("aria-selected",x===b));
+ document.querySelectorAll(".panel").forEach(p=>p.hidden=p.id!==b.dataset.t);
+}));
+document.getElementById("enviar").addEventListener("click",()=>{
+ const t=document.getElementById("nota").value.trim();
+ document.getElementById("salida").textContent=t?`Tu reflexión: "${t}"`:"Escribe algo primero para poder mostrarlo.";
+});
+</script>
+</body>
+</html>
